@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-codex",
+  "description": "Let Codex, OpenAI's coding helper, do the coding in your Sovra projects. Sovra installs it, signs you in with OpenAI and checks it works; you choose it under More in any Code project. Every change is shown, asks first the way Sovra's own helper does, and can be undone."
+}
